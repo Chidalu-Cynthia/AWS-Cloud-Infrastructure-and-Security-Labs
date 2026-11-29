@@ -22,6 +22,7 @@ Reviewed CloudWatch metrics for the deployed EC2 instances, including:
 - CPU utilization
 - NetworkIn and NetworkOut
 - Instance and system status checks
+- ![EC2 CloudWatch CPU and Network Metrics](screenshots/EC2%20CloudWatch%20Metrics.png)
 
 During the review, an unusual inbound network activity spike was identified on:
 
@@ -30,7 +31,7 @@ During the review, an unusual inbound network activity spike was identified on:
 - **Time:** 02:20 UTC
 - **Inbound traffic:** Approximately 1.44 MB
 - **CPU utilization:** Brief increase from 0.11% to 2.08%
-
+- ![EC2 Network Spike](screenshots/EC2%20network%20spike.png)
 No significant outbound traffic spike or EC2 status check failure was observed.
 
 ## 4. EC2 Security Investigation
