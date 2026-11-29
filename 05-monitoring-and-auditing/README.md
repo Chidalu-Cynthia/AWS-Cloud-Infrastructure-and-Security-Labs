@@ -59,6 +59,7 @@ The investigation included:
 The investigation established the following:
 
 - No matching manual EC2 management action was identified in CloudTrail Event History.
+- ![CloudTrail Event History](screenshots/Cloudtrail%20Event%20History.png)
 - No relevant SSM Run Command record was found for the instance.
 - Nginx logs showed successful Application Load Balancer health-check requests.
 - System logs showed scheduled activity around the time of the spike, including cron execution, `sysstat` collection and firmware update activity.
@@ -83,6 +84,7 @@ Reviewed CloudWatch Logs for:
 `CloudSecurity-Lambda-Lab`
 
 The execution log recorded a successful invocation on 17 November 2026.
+![Lambda Execution Log](screenshots/Lambda%20Execution%20Log.png)
 
 CloudWatch monitoring metrics were examined using a custom date range covering the execution time.
 
@@ -98,6 +100,7 @@ Observed results:
 | Concurrent executions | 1 |
 
 The execution completed successfully without a recorded error or throttling event.
+![Lambda CloudWatch Monitoring Metrics](screenshots/Lambda%20Monitoring%20Metrics.png)
 
 ## 6. Monitoring and Auditing Findings
 
