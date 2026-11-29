@@ -45,8 +45,10 @@ The investigation included:
 - Using SSH to access the EC2 instance and investigate activity at the operating system level.
 - Using `grep` to search and filter relevant log entries.
 - Examining Nginx access logs for incoming application requests and load balancer health checks.
+- ![Nginx Access Log](screenshots/Nginx%20Access%20Log.png)
 - Reviewing authentication logs for login and access activity.
 - Examining system logs, cron activity and scheduled tasks.
+- ![Linux System Log Investigation](screenshots/Linux%20System%20Log%20Investigation.png)
 - Reviewing kernel logs for system-level events.
 - Checking `sysstat` collection and firmware update activity around the time of the spike.
 - Reviewing Application Load Balancer metrics and target health.
