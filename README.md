@@ -83,24 +83,18 @@ Projects include relevant evidence to support the configurations and results doc
 
 ## Repository Structure
 
-AWS-Cloud-Infrastructure-and-Security-Labs/
-│
-├── README.md
-│
-├── 01-account-setup-and-security/
-├── 02-vpc-networking/
-├── 03-ec2-and-linux/
-├── 04-ebs-storage/
-├── 05-monitoring-and-auditing/
-├── 06-s3-storage/
-├── 07-efs-storage/
-├── 08-iam-polp-rbac/
-├── 09-application-load-balancing/
-├── 10-serverless-computing/
-├── 11-database-services-and-security/
-└── 12-cloudfront-route53-and-waf/
-```
-
+- `01-account-setup-and-security/`
+- `02-vpc-networking/`
+- `03-ec2-and-linux/`
+- `04-ebs-storage/`
+- `05-monitoring-and-auditing/`
+- `06-s3-storage/`
+- `07-efs-storage/`
+- `08-iam-polp-rbac/`
+- `09-application-load-balancing/`
+- `10-serverless-computing/`
+- `11-database-services-and-security/`
+- `12-cloudfront-route53-and-waf/`
 ## Tools & Technologies
 
 | **Category** | **Tools** |
